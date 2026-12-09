@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Berpetualang di Jawa Barat</title>
+<meta name="claude:search" content="Game edukasi interaktif statistika untuk siswa kelas XII SMA bertema budaya dan alam Jawa Barat. Pemain mempelajari materi, contoh soal, mengerjakan 20 soal pilihan ganda, mengisi refleksi, dan melihat nilai akhir. Mirip kuis belajar bergaya petualangan.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--leaf:#4f8a3c;--deep:#2f5d34;--wood:#8b5e3c;--bg:#fbf6e9;--card:#fffdf6;--sky:#8ec5e6;--mega:#2f5f8f;--ink:#26301f;--soft:#e8efd9;--ok:#2e7d32;--bad:#b3463a;--sh:0 6px 20px rgba(60,70,40,.14);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171f14;--card:#222d1d;--ink:#eef0e2;--soft:#2c3a25;--leaf:#74b35c;--deep:#a9d18f;--wood:#c9966b;--mega:#8db7e3;--sh:0 6px 20px rgba(0,0,0,.4)}}
+:root[data-theme="dark"]{--bg:#171f14;--card:#222d1d;--ink:#eef0e2;--soft:#2c3a25;--leaf:#74b35c;--deep:#a9d18f;--wood:#c9966b;--mega:#8db7e3;--sh:0 6px 20px rgba(0,0,0,.4)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Segoe UI",system-ui,Arial,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--deep);line-height:1.25;margin:.2em 0 .5em}
+nav{position:sticky;top:0;z-index:5;background:var(--deep);display:flex;gap:4px;overflow-x:auto;padding:8px 10px;padding-top:calc(8px + env(safe-area-inset-top,0px))}
+nav button{flex:none;background:transparent;color:#f4f1e1;border:0;border-radius:20px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer;opacity:.75}
+nav button.on{background:#f4f1e1;color:#2f5d34;opacity:1;font-weight:600}
+nav button:disabled{opacity:.35;cursor:not-allowed}
+main{max-width:880px;margin:0 auto;padding:16px}
+.pg{display:none;animation:in .45s ease}.pg.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.card{background:var(--card);border-radius:20px;box-shadow:var(--sh);padding:20px;margin:14px 0;border:1px solid rgba(139,94,60,.15)}
+.story{background:var(--soft);border-left:5px solid var(--wood);border-radius:14px;padding:12px 16px;margin:12px 0;font-style:italic}
+.mega{height:26px;margin:6px 0;background:radial-gradient(circle at 50% 100%,var(--mega) 0 9px,transparent 10px) 0 0/26px 26px repeat-x;opacity:.55}
+.hero{border-radius:24px;overflow:hidden;box-shadow:var(--sh);margin-bottom:8px}.hero svg{display:block;width:100%;height:auto}
+.hero-t{text-align:center;padding:6px 8px}.hero-t h1{font-size:clamp(26px,6vw,44px);letter-spacing:1px;margin:.1em 0}
+.sub{color:var(--wood);font-size:1.1rem;margin:0}
+.btn{background:linear-gradient(180deg,var(--leaf),var(--deep));color:#fff;border:0;border-radius:30px;padding:12px 26px;font:inherit;font-weight:700;letter-spacing:.5px;cursor:pointer;box-shadow:0 4px 0 rgba(0,0,0,.2);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(2px)}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.btn.alt{background:linear-gradient(180deg,#a97a54,var(--wood))}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;margin-top:16px}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:12px}.form label{font-size:13px;font-weight:600;color:var(--wood)}
+input,select,textarea{width:100%;padding:10px 12px;border-radius:12px;border:1.5px solid #c9d6b4;background:var(--bg);color:var(--ink);font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--sky)}
+.err{color:var(--bad);font-weight:600;min-height:1.5em}
+@media(max-width:560px){.form{grid-template-columns:1fr}}
+ol.steps{padding-left:0;list-style:none;counter-reset:s}ol.steps li{counter-increment:s;display:flex;gap:12px;align-items:center;margin:10px 0}
+ol.steps li:before{content:counter(s);flex:none;width:34px;height:34px;border-radius:50%;background:var(--leaf);color:#fff;display:grid;place-items:center;font-weight:700}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}.tabs button{flex:none;border:1.5px solid var(--leaf);background:transparent;color:var(--deep);border-radius:20px;padding:6px 14px;font:inherit;font-size:14px;cursor:pointer}
+.tabs button.on{background:var(--leaf);color:#fff}
+.f{background:var(--soft);border-radius:12px;padding:10px 14px;margin:8px 0;font-family:Georgia,serif;overflow-x:auto}
+table{border-collapse:collapse;margin:8px 0;max-width:100%}td,th{border:1px solid #b9c7a4;padding:5px 12px;text-align:center}th{background:var(--soft)}
+.bar{display:flex;align-items:center;gap:8px;margin:4px 0;font-size:14px}.bar i{display:block;height:20px;border-radius:0 8px 8px 0;background:linear-gradient(90deg,var(--leaf),var(--mega))}
+.bar span:first-child{width:110px;flex:none}
+.ex{border-left:5px solid var(--mega)}.ex h3{margin-top:0}.ex b{color:var(--mega)}
+.prog{height:12px;background:var(--soft);border-radius:8px;overflow:hidden}.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--leaf),var(--sky));transition:width .5s}
+.tag{display:inline-block;font-size:12px;background:var(--soft);color:var(--deep);border-radius:12px;padding:2px 10px;margin-right:6px}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:var(--bg);color:var(--ink);border:2px solid #c9d6b4;border-radius:14px;padding:10px 14px;margin:8px 0;font:inherit;cursor:pointer;transition:.2s}
+.opt b{flex:none;width:28px;height:28px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-size:14px}
+.opt:hover:not(:disabled){border-color:var(--leaf)}.opt.sel{border-color:var(--mega);background:var(--soft)}
+.opt.right{border-color:var(--ok);background:rgba(46,125,50,.18)}.opt.wrong{border-color:var(--bad);background:rgba(179,70,58,.16)}
+.fb{border-radius:14px;padding:12px 16px;margin-top:10px}.fb.ok{background:rgba(46,125,50,.15)}.fb.no{background:rgba(179,70,58,.14)}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:12px 0}
+.stat div{background:var(--soft);border-radius:14px;padding:10px;text-align:center}.stat b{display:block;font-size:1.5rem;color:var(--deep)}
+.score{font:700 64px Georgia,serif;color:var(--deep);text-align:center;line-height:1}
+.q{margin:12px 0}.q p{font-weight:600;margin:.3em 0}.q label{display:block;font-weight:400;color:var(--ink);font-size:16px;margin:2px 0}.q input[type=radio]{width:auto;margin-right:8px}
+</style>
+</head>
+<body>
+<nav id="nav"></nav>
+<main>
+
+<section class="pg on" id="home">
+<div class="hero"><svg viewBox="0 0 600 230" role="img" aria-label="Pemandangan Jawa Barat">
+<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ec5e6"/><stop offset="1" stop-color="#fbf1d5"/></linearGradient></defs>
+<rect width="600" height="230" fill="url(#sk)"/><circle cx="480" cy="55" r="26" fill="#f6dc8b"/>
+<g fill="#fff" opacity=".85"><ellipse cx="110" cy="50" rx="40" ry="11"/><ellipse cx="140" cy="42" rx="26" ry="10"/><ellipse cx="330" cy="36" rx="34" ry="9"/></g>
+<polygon points="0,150 110,60 200,140 300,40 420,150 600,80 600,230 0,230" fill="#5c7fa3"/>
+<polygon points="0,170 90,110 190,165 310,100 430,170 600,120 600,230 0,230" fill="#4a7a4c"/>
+<path d="M0 185 Q150 150 300 185 T600 175 V230 H0Z" fill="#5d9a45"/>
+<g stroke="#3d7a38" stroke-width="3" fill="none" opacity=".7"><path d="M0 195 Q150 165 300 195 T600 187"/><path d="M0 207 Q150 178 300 207 T600 199"/><path d="M0 219 Q150 190 300 219 T600 211"/></g>
+<g transform="translate(70 128)"><rect x="8" y="22" width="64" height="30" fill="#e9d5a8"/><polygon points="0,24 40,-6 80,24 70,28 40,6 10,28" fill="#8b5e3c"/><rect x="34" y="32" width="12" height="20" fill="#6a4429"/></g>
+<g transform="translate(470 130)"><rect x="8" y="22" width="64" height="30" fill="#e9d5a8"/><polygon points="0,24 40,-6 80,24 70,28 40,6 10,28" fill="#8b5e3c"/><rect x="34" y="32" width="12" height="20" fill="#6a4429"/></g>
+</svg></div>
+<div class="hero-t"><h1>BERPETUALANG DI JAWA BARAT</h1><p class="sub">Petualangan Seru Menjelajahi Dunia Statistika</p></div>
+<div class="mega"></div>
+<div class="card"><p>Selamat datang, Penjelajah! 🎋 Dari kebun teh Puncak, pegunungan Bandung, hingga desa Sunda, setiap tempat menyimpan misi matematika. Pelajari statistika, kerjakan 20 tantangan, dan buktikan kemampuanmu. <b>Matematika Wajib · Kelas XII SMA</b></p>
+<h3>Identitas Penjelajah</h3>
+<div class="form">
+<div><label for="nama">Nama siswa</label><input id="nama" autocomplete="name"></div>
+<div><label for="kelas">Kelas</label><input id="kelas" placeholder="contoh: XII IPA 1"></div>
+<div><label for="absen">Nomor absen</label><input id="absen" inputmode="numeric"></div>
+<div><label for="sekolah">Nama sekolah</label><input id="sekolah"></div></div>
+<div class="err" id="err"></div>
+<div class="row" style="justify-content:center"><button class="btn" id="start">MULAI PETUALANGAN 🏔️</button></div></div>
+</section>
+
+<section class="pg" id="guide"><h2>🧭 Petunjuk Penggunaan</h2>
+<div class="story">Seorang penjelajah selalu membaca peta sebelum berangkat. Inilah petamu.</div>
+<div class="card"><ol class="steps"><li>Masukkan identitas sebelum memulai.</li><li>Pelajari tujuan pembelajaran.</li><li>Baca materi yang tersedia.</li><li>Pelajari contoh soal.</li><li>Kerjakan 20 soal latihan.</li><li>Isi refleksi pembelajaran.</li><li>Lihat hasil evaluasi akhir.</li></ol>
+<p>Tips: pilih satu jawaban lalu tekan <b>KONFIRMASI JAWABAN</b>. Setelah dikonfirmasi, jawaban tidak bisa diganti. Setiap jawaban benar bernilai 5 poin.</p></div>
+<div class="row"><span></span><button class="btn" data-go="goal">Lanjut →</button></div></section>
+
+<section class="pg" id="goal"><h2>🎯 Tujuan Pembelajaran</h2>
+<div class="story">Pos pertama: kaki Gunung Salak. Sebelum mendaki, kenali dulu tujuan perjalananmu.</div>
+<div class="card"><p>Setelah mengikuti pembelajaran, kamu diharapkan mampu:</p><ol><li>Memahami konsep dasar statistika dan jenis-jenis data.</li><li>Mengidentifikasi dan menyajikan data dalam tabel dan diagram.</li><li>Menghitung mean, median, dan modus.</li><li>Memahami ukuran penyebaran data: jangkauan, kuartil, jangkauan interkuartil, dan simpangan kuartil.</li><li>Menganalisis dan menginterpretasikan data dalam kehidupan sehari-hari.</li><li>Menyelesaikan permasalahan statistika dengan tepat.</li></ol></div>
+<div class="row"><button class="btn alt" data-go="guide">← Kembali</button><button class="btn" data-go="materi">Ke Materi →</button></div></section>
+
+<section class="pg" id="materi"><h2>📖 Materi Statistika</h2>
+<div class="story" id="mstory"></div>
+<div class="tabs" id="mtabs"></div><div class="card" id="mbody"></div>
+<div class="row"><button class="btn alt" id="mprev">← Sebelumnya</button><button class="btn" id="mnext">Berikutnya →</button></div></section>
+
+<section class="pg" id="contoh"><h2>✏️ Contoh Soal dan Pembahasan</h2>
+<div class="story">Di desa Sunda, Abah menunjukkan cara menghitung hasil panen. Perhatikan langkahnya baik-baik.</div>
+<div id="exs"></div>
+<div class="row"><button class="btn alt" data-go="materi">← Materi</button><button class="btn" data-go="latihan">Mulai Latihan →</button></div></section>
+
+<section class="pg" id="latihan"><h2>⚔️ Tantangan Petualangan</h2><div id="qbox"></div></section>
+
+<section class="pg" id="refleksi"><h2>🌄 REFLEKSI PETUALANGAN BELAJAR</h2>
+<div class="story">Kamu tiba di puncak. Duduklah sejenak dan renungkan perjalananmu.</div>
+<div class="card" id="rbox"></div>
+<div class="row"><span></span><button class="btn" id="rsave">Lihat Hasil →</button></div></section>
+
+<section class="pg" id="hasil"><h2>🏆 Hasil Evaluasi</h2><div id="hbox"></div></section>
+
+<section class="pg" id="tutup"><h2>🎋 Kesimpulan Pembelajaran</h2>
+<div class="card"><p>Statistika membantu manusia <b>mengumpulkan, menyajikan, mengolah, dan menganalisis data</b> untuk memperoleh informasi yang berguna dalam kehidupan sehari-hari. Dengan statistika kita dapat membaca data wisata, hasil panen, hingga nilai belajar, lalu mengambil keputusan yang tepat.</p>
+<div class="mega"></div>
+<h3 style="text-align:center">Selamat! Kamu telah menyelesaikan petualangan matematika di Jawa Barat. Teruslah belajar, karena setiap angka memiliki cerita!</h3></div>
+<div class="row"><button class="btn alt" data-go="hasil">← Hasil</button><button class="btn" data-go="pustaka">Daftar Pustaka →</button></div></section>
+
+<section class="pg" id="pustaka"><h2>📚 Daftar Pustaka</h2>
+<div class="card"><ol><li>Kementerian Pendidikan dan Kebudayaan (Kemendikbud). <i>Buku Teks Matematika SMA/MA Kelas XII</i>, bab Statistika. Pusat Perbukuan.</li><li>Buku teks statistika tingkat SMA/MA yang digunakan di sekolah masing-masing (sesuai buku pegangan guru).</li></ol>
+<p style="font-size:14px"><i>Catatan: nama tempat wisata disebut sebagai konteks cerita. Seluruh angka dalam contoh dan soal adalah data ilustrasi buatan untuk latihan, bukan data resmi. Judul, penerbit, dan tahun terbit sebaiknya disesuaikan dengan buku yang benar-benar dipakai.</i></p></div>
+<div class="row"><button class="btn alt" data-go="tutup">← Kesimpulan</button><button class="btn" data-go="home">Kembali ke Beranda</button></div></section>
+
+</main>
+<script>
+var $=function(s){return document.querySelector(s)};
+var PG=[["home","Beranda"],["guide","Petunjuk"],["goal","Tujuan"],["materi","Materi"],["contoh","Contoh"],["latihan","Latihan"],["refleksi","Refleksi"],["hasil","Hasil"],["tutup","Kesimpulan"],["pustaka","Pustaka"]];
+var S={p:null,ans:[],ref:{},cur:0,started:false,mi:0};
+function save(){try{localStorage.setItem("jabar-stat",JSON.stringify(S))}catch(e){}}
+function load(){try{var d=JSON.parse(localStorage.getItem("jabar-stat")||"null");if(d&&d.p){S=d;S.ans=S.ans||[];S.ref=S.ref||{};}}catch(e){}}
+function navDraw(cur){$("#nav").innerHTML=PG.map(function(p){return '<button data-go="'+p[0]+'"'+(p[0]===cur?' class="on"':'')+((!S.started&&p[0]!=="home")?' disabled':'')+'>'+p[1]+'</button>'}).join("")}
+function show(id){
+  if(id==="latihan")qRender();if(id==="hasil")hRender();if(id==="refleksi")rRender();if(id==="materi")mRender();if(id==="contoh")eRender();
+  document.querySelectorAll(".pg").forEach(function(s){s.classList.toggle("on",s.id===id)});
+  navDraw(id);window.scrollTo({top:0,behavior:"smooth"});
+}
+document.addEventListener("click",function(e){var t=e.target.closest("[data-go]");if(t&&!t.disabled)show(t.dataset.go)});
+
+/* IDENTITAS */
+$("#start").onclick=function(){
+  var v={nama:$("#nama").value.trim(),kelas:$("#kelas").value.trim(),absen:$("#absen").value.trim(),sekolah:$("#sekolah").value.trim()};
+  if(!v.nama||!v.kelas||!v.absen||!v.sekolah){$("#err").textContent="Lengkapi dulu nama, kelas, nomor absen, dan sekolah ya.";return}
+  $("#err").textContent="";S.p=v;S.started=true;save();show("guide");
+};
+
+/* MATERI */
+var MS=["Pos 1 · Kebun Teh Puncak: hamparan hijau ini penuh data, mari kenali dasarnya.","Pos 1 · Kebun Teh Puncak: data harus disajikan agar mudah dibaca.","Pos 2 · Pegunungan Bandung: mencari nilai yang mewakili seluruh data.","Pos 2 · Pegunungan Bandung: seberapa menyebar data dari tengahnya?","Pos 3 · Desa Sunda: saatnya membaca cerita di balik angka."];
+var MT=["1. Pengenalan","2. Penyajian Data","3. Pemusatan","4. Penyebaran","5. Analisis"];
+var MB=[
+'<h3>Pengenalan Statistika</h3><p><b>Statistika</b> adalah ilmu tentang cara mengumpulkan, menyajikan, mengolah, dan menganalisis data, lalu menarik kesimpulan.</p><p><b>Statistik</b> adalah ukuran yang dihitung dari data sampel, misalnya rata-rata tinggi 30 siswa yang diambil sebagai sampel.</p><p><b>Data</b> adalah keterangan berupa angka atau kategori tentang suatu hal.</p><h3>Jenis Data</h3><table><tr><th colspan=2>Kualitatif (kategori)</th><th colspan=2>Kuantitatif (angka)</th></tr><tr><td>Nominal</td><td>Ordinal</td><td>Diskrit</td><td>Kontinu</td></tr><tr><td>tanpa urutan: jenis teh, nama desa</td><td>berurutan: baik, cukup, kurang</td><td>hasil menghitung: 120 pengunjung</td><td>hasil mengukur: tinggi 165,5 cm</td></tr></table><h3>Populasi dan Sampel</h3><p><b>Populasi</b> adalah seluruh objek yang diteliti. <b>Sampel</b> adalah sebagian populasi yang benar-benar diamati dan mewakili populasi.</p><div class="f">Contoh: 5.000 pengunjung Kawah Putih = populasi; 200 pengunjung yang diwawancarai = sampel.</div>',
+'<h3>Penyajian Data</h3><p>Penyajian data adalah cara menampilkan data dalam bentuk tabel atau diagram agar mudah dibaca dan dibandingkan.</p><p><b>Tabel distribusi frekuensi</b> mencatat berapa kali tiap nilai muncul.</p><table><tr><th>Anggota rombongan</th><th>2</th><th>3</th><th>4</th></tr><tr><th>Frekuensi</th><td>5</td><td>10</td><td>5</td></tr></table><p><b>Diagram batang</b> membandingkan nilai antar kategori. <b>Diagram garis</b> menunjukkan perubahan data dari waktu ke waktu. <b>Diagram lingkaran</b> menunjukkan bagian terhadap keseluruhan (persen atau sudut).</p><p>Contoh: pengunjung wisata per bulan (ribu orang)</p><div class="bar"><span>Kebun Teh</span><i style="width:40%"></i><span>40</span></div><div class="bar"><span>Kawah Putih</span><i style="width:30%"></i><span>30</span></div><div class="bar"><span>Situ Patenggang</span><i style="width:20%"></i><span>20</span></div><div class="bar"><span>Curug</span><i style="width:10%"></i><span>10</span></div><p><b>Cara membaca:</b> Kebun Teh paling ramai (40 ribu). Dalam diagram lingkaran, bagiannya = 40/100 × 360° = 144°. Rumus: <span class="f">sudut = (nilai ÷ total) × 360°</span></p>',
+'<h3>Ukuran Pemusatan Data</h3><p><b>Mean (rata-rata)</b> adalah jumlah semua data dibagi banyak data.</p><div class="f">x̄ = (x₁ + x₂ + … + xₙ) ÷ n &nbsp; atau &nbsp; x̄ = Σ(fᵢ·xᵢ) ÷ Σfᵢ</div><p><b>Median</b> adalah nilai tengah setelah data diurutkan. Jika n ganjil, median adalah data ke-(n+1)/2. Jika n genap, median adalah rata-rata data ke-n/2 dan ke-(n/2+1).</p><p><b>Modus</b> adalah nilai yang paling sering muncul.</p><div class="f">Data panen teh (kuintal): 4, 6, 6, 7, 9<br>x̄ = (4+6+6+7+9) ÷ 5 = 32 ÷ 5 = 6,4<br>Median = data ke-3 = 6 &nbsp;|&nbsp; Modus = 6</div><p>Mean peka terhadap nilai ekstrem, sedangkan median lebih tahan terhadap nilai ekstrem.</p>',
+'<h3>Ukuran Penyebaran Data</h3><p><b>Jangkauan (range)</b> adalah selisih data terbesar dan terkecil.</p><div class="f">R = xmaks − xmin</div><p><b>Kuartil</b> membagi data terurut menjadi empat bagian sama banyak. Q₂ adalah median. Q₁ adalah median separuh bawah. Q₃ adalah median separuh atas. Jika n ganjil, median tidak ikut dimasukkan ke separuh data.</p><div class="f">Jangkauan interkuartil: H = Q₃ − Q₁<br>Simpangan kuartil: Qd = ½ (Q₃ − Q₁)</div><div class="f">Data: 2, 4, 6, 8, 10, 12, 14, 16<br>Separuh bawah 2, 4, 6, 8 → Q₁ = (4+6)÷2 = 5<br>Separuh atas 10, 12, 14, 16 → Q₃ = (12+14)÷2 = 13<br>H = 13 − 5 = 8 ; Qd = ½ × 8 = 4 ; R = 16 − 2 = 14</div><p>Semakin kecil jangkauan dan simpangan kuartil, semakin seragam datanya.</p>',
+'<h3>Analisis dan Interpretasi Data</h3><p><b>Membaca data:</b> lihat judul, satuan, dan kategori, lalu cari nilai terbesar, terkecil, dan pola perubahannya.</p><p><b>Membandingkan kelompok:</b> bandingkan ukuran pemusatan (mean/median) dan ukuran penyebaran (jangkauan/Qd).</p><table><tr><th></th><th>Mean</th><th>Qd</th></tr><tr><th>Kebun A</th><td>50</td><td>2</td></tr><tr><th>Kebun B</th><td>50</td><td>6</td></tr></table><p>Rata-ratanya sama, tetapi Kebun A punya Qd lebih kecil, jadi hasil panennya <b>lebih seragam dan konsisten</b>.</p><p><b>Menarik kesimpulan:</b> pilih ukuran yang tepat. Bila ada data yang jauh berbeda (pencilan), median lebih mewakili daripada mean. Kesimpulan harus didukung angka, bukan perkiraan.</p><p><b>Penerapan:</b> pengelola wisata memakai rata-rata pengunjung untuk menyiapkan petugas, dan petani membandingkan panen antar musim untuk menentukan jadwal tanam.</p>'];
+function mRender(){
+  $("#mstory").textContent=MS[S.mi];$("#mbody").innerHTML=MB[S.mi];
+  $("#mtabs").innerHTML=MT.map(function(t,i){return '<button data-i="'+i+'" class="'+(i===S.mi?"on":"")+'">'+t+'</button>'}).join("");
+  $("#mprev").style.visibility=S.mi?"visible":"hidden";
+  $("#mnext").textContent=S.mi<4?"Berikutnya →":"Ke Contoh Soal →";
+}
+$("#mtabs").onclick=function(e){var b=e.target.closest("button");if(b){S.mi=+b.dataset.i;mRender();window.scrollTo({top:0,behavior:"smooth"})}};
+$("#mprev").onclick=function(){S.mi--;mRender();window.scrollTo({top:0,behavior:"smooth"})};
+$("#mnext").onclick=function(){if(S.mi<4){S.mi++;mRender();window.scrollTo({top:0,behavior:"smooth"})}else show("contoh")};
+
+/* CONTOH SOAL */
+var EX=[
+["Contoh 1 · Penyajian Data","Pengunjung wisata (ribu orang): Kebun Teh 40, Kawah Putih 30, Situ Patenggang 20, Curug 10.","Besar sudut tiap sektor pada diagram lingkaran.","Sudut = (nilai ÷ total) × 360°","Total = 40+30+20+10 = 100.<br>Kebun Teh: 40/100×360° = 144°.<br>Kawah Putih: 30/100×360° = 108°.<br>Situ Patenggang: 20/100×360° = 72°.<br>Curug: 10/100×360° = 36°.","144°, 108°, 72°, dan 36° (jumlahnya 360°)."],
+["Contoh 2 · Mean, Median, Modus","Hasil panen (kuintal) 10 petak: 4, 7, 5, 9, 7, 6, 7, 8, 5, 6.","Mean, median, dan modus.","x̄ = Σx ÷ n; median = nilai tengah data terurut; modus = nilai paling sering.","Jumlah = 64, n = 10, maka x̄ = 64÷10 = 6,4.<br>Urut: 4, 5, 5, 6, 6, 7, 7, 7, 8, 9. Data ke-5 = 6 dan ke-6 = 7, maka median = (6+7)÷2 = 6,5.<br>Angka 7 muncul 3 kali (terbanyak).","Mean = 6,4; median = 6,5; modus = 7."],
+["Contoh 3 · Jangkauan","Pengunjung 7 hari di Curug: 35, 42, 28, 50, 45, 38, 31.","Jangkauan data.","R = xmaks − xmin","Data terbesar = 50, data terkecil = 28.<br>R = 50 − 28 = 22.","Jangkauan = 22 pengunjung."],
+["Contoh 4 · Kuartil dan Simpangan Kuartil","Data terurut: 12, 15, 17, 20, 22, 25, 28, 30 (n = 8).","Q₁, Q₂, Q₃, H, dan Qd.","H = Q₃ − Q₁; Qd = ½(Q₃ − Q₁)","Q₂ = (20+22)÷2 = 21.<br>Separuh bawah 12, 15, 17, 20 → Q₁ = (15+17)÷2 = 16.<br>Separuh atas 22, 25, 28, 30 → Q₃ = (25+28)÷2 = 26,5.<br>H = 26,5 − 16 = 10,5; Qd = ½ × 10,5 = 5,25.","Q₁ = 16; Q₂ = 21; Q₃ = 26,5; H = 10,5; Qd = 5,25."]];
+function eRender(){$("#exs").innerHTML=EX.map(function(x){return '<div class="card ex"><h3>'+x[0]+'</h3><p><b>Diketahui:</b> '+x[1]+'</p><p><b>Ditanya:</b> '+x[2]+'</p><p><b>Rumus:</b> '+x[3]+'</p><p><b>Langkah:</b><br>'+x[4]+'</p><p><b>Jawaban akhir:</b> '+x[5]+'</p></div>'}).join("")}
+
+/* 20 SOAL */
+var Q=[
+["Pengenalan","Mudah","Banyaknya pengunjung Kebun Teh Puncak setiap hari termasuk jenis data …",["Kualitatif nominal","Kualitatif ordinal","Kuantitatif diskrit","Kuantitatif kontinu","Kategorik"],2,"Banyak pengunjung diperoleh dengan menghitung dan berupa bilangan bulat, sehingga termasuk data kuantitatif diskrit."],
+["Pengenalan","Mudah","Dinas Pariwisata ingin mengetahui kepuasan 2.000 pengunjung Tangkuban Parahu. Petugas hanya mewawancarai 100 pengunjung. Kelompok 100 pengunjung itu disebut …",["Populasi","Sampel","Variabel","Parameter","Data kualitatif"],1,"Sebagian anggota populasi yang diamati disebut sampel."],
+["Penyajian","Sedang","Hasil panen sebuah desa 2.400 ton dengan komposisi: teh 40%, padi 20%, lainnya 15%, dan sayuran 25%. Panen sayuran adalah … ton.",["480","540","720","960","600"],4,"Sayuran = 25% × 2.400 = 600 ton."],
+["Penyajian","Sedang","Tabel banyak rombongan wisata menurut jumlah anggotanya: 2 orang = 4 rombongan, 3 orang = 6 rombongan, 4 orang = 8 rombongan, 5 orang = 2 rombongan. Persentase rombongan beranggota 4 orang adalah …",["20%","30%","35%","40%","45%"],3,"Total rombongan = 4+6+8+2 = 20. Persentase = 8/20 × 100% = 40%."],
+["Pemusatan","Mudah","Hasil panen teh (kuintal): 6, 8, 7, 9, 5, 8, 9, 8. Modus data tersebut adalah …",["8","7","6","9","7,5"],0,"Angka 8 muncul 3 kali, paling banyak. Modus = 8."],
+["Pemusatan","Mudah","Pengunjung Situ Patenggang selama 5 hari: 80, 95, 70, 110, 95. Rata-rata pengunjung per hari adalah …",["85","88","92","90","95"],3,"Jumlah = 450. Rata-rata = 450 ÷ 5 = 90."],
+["Pemusatan","Sedang","Data harga tiket (ribu rupiah): 12, 15, 9, 20, 14, 18. Median data tersebut adalah …",["14","14,5","15","15,5","16"],1,"Terurut: 9, 12, 14, 15, 18, 20. n = 6 (genap), median = (14+15)÷2 = 14,5."],
+["Pemusatan","Sedang","Kelompok tani A (10 petani) rata-rata panen 80 kg dan kelompok B (15 petani) rata-rata 70 kg. Rata-rata panen gabungan kedua kelompok adalah … kg.",["72","73","75","76","74"],4,"Jumlah = 10×80 + 15×70 = 800 + 1.050 = 1.850. Rata-rata = 1.850 ÷ 25 = 74."],
+["Pemusatan","Sedang","Skor ulasan wisata: skor 5 (2 orang), skor 6 (4 orang), skor 7 (6 orang), skor 8 (5 orang), skor 9 (3 orang). Rata-rata skornya adalah …",["7,00","7,10","7,15","7,25","7,50"],2,"Σfx = 10+24+42+40+27 = 143; Σf = 20. Rata-rata = 143 ÷ 20 = 7,15."],
+["Pemusatan","Sulit","Rata-rata 7 buah bilangan adalah 8. Jika salah satu bilangan, yaitu 20, dikeluarkan, rata-rata 6 bilangan sisanya adalah …",["5","6","6,5","7","7,5"],1,"Jumlah awal = 7×8 = 56. Jumlah sisa = 56 − 20 = 36. Rata-rata = 36 ÷ 6 = 6."],
+["Penyebaran","Mudah","Suhu harian Lembang (°C): 16, 18, 15, 20, 19, 17. Jangkauan data tersebut adalah …",["3","4","6","5","7"],3,"R = 20 − 15 = 5."],
+["Penyebaran","Mudah","Data terurut: 4, 6, 7, 9, 10, 12, 15. Jangkauan interkuartilnya adalah …",["5","6","7","8","9"],1,"n = 7. Separuh bawah (4, 6, 7) → Q₁ = 6. Separuh atas (10, 12, 15) → Q₃ = 12. H = 12 − 6 = 6."],
+["Penyebaran","Sedang","Data: 3, 5, 6, 8, 9, 11, 12, 14. Simpangan kuartilnya adalah …",["2","2,5","3","3,5","6"],2,"Q₁ = (5+6)÷2 = 5,5; Q₃ = (11+12)÷2 = 11,5. Qd = ½(11,5 − 5,5) = 3."],
+["Penyebaran","Sedang","Pada data nilai kuis, kuartil bawah Q₁ = 48 dan kuartil atas Q₃ = 76. Simpangan kuartilnya adalah …",["12","14","28","62","124"],1,"Qd = ½(Q₃ − Q₁) = ½(76 − 48) = ½ × 28 = 14."],
+["Penyebaran","Sulit","Jangkauan interkuartil data panen adalah 16 dan Q₃ = 58. Nilai Q₁ dan simpangan kuartilnya adalah …",["Q₁ = 74; Qd = 8","Q₁ = 42; Qd = 16","Q₁ = 42; Qd = 8","Q₁ = 50; Qd = 8","Q₁ = 42; Qd = 4"],2,"H = Q₃ − Q₁ → Q₁ = 58 − 16 = 42. Qd = ½ × 16 = 8."],
+["Penyebaran","Sulit","Data harga oleh-oleh (ribu): 12, 14, 15, 17, 18, 20, 22, 25, 27, 30. Jangkauan interkuartil dan simpangan kuartilnya berturut-turut adalah …",["18 dan 9","10 dan 5","10 dan 10","5 dan 10","15 dan 7,5"],1,"n = 10. Separuh bawah (12, 14, 15, 17, 18) → Q₁ = 15. Separuh atas (20, 22, 25, 27, 30) → Q₃ = 25. H = 10, Qd = 5."],
+["Analisis","Sedang","Kebun A: rata-rata panen 75 kuintal, Qd = 4. Kebun B: rata-rata 75 kuintal, Qd = 10. Kesimpulan yang tepat adalah …",["Kebun A hasil panennya lebih beragam","Kebun B hasil panennya lebih seragam","Kebun A hasil panennya lebih seragam","Kebun B rata-ratanya lebih tinggi","Kedua kebun hasilnya persis sama"],2,"Rata-rata sama, tetapi Qd Kebun A lebih kecil, artinya data lebih mengumpul (seragam)."],
+["Analisis","Sedang","Harga oleh-oleh (ribu rupiah): 20, 22, 24, 25, 150. Ukuran pemusatan yang paling mewakili data adalah …",["Mean","Median","Modus","Jangkauan","Kuartil atas"],1,"Ada nilai ekstrem (150) yang menarik mean menjadi 48,2, padahal kebanyakan harga sekitar 20–25. Median = 24 lebih mewakili."],
+["Analisis","Sulit","Panen teh Januari–Juni (ton): 12, 15, 18, 14, 20, 17. Banyak bulan dengan panen di atas rata-rata adalah …",["1","2","4","5","3"],4,"Rata-rata = 96 ÷ 6 = 16. Di atas 16: 18, 20, 17, yaitu 3 bulan."],
+["Analisis","Sulit","Rata-rata pengeluaran 25 wisatawan adalah Rp200.000. Setelah 5 wisatawan baru bergabung, rata-rata 30 wisatawan menjadi Rp210.000. Rata-rata pengeluaran 5 wisatawan baru adalah …",["Rp240.000","Rp250.000","Rp260.000","Rp270.000","Rp300.000"],2,"Total awal = 25×200 = 5.000 (ribu). Total baru = 30×210 = 6.300. Selisih 1.300 untuk 5 orang → 1.300 ÷ 5 = 260 ribu."]];
+var L="ABCDE",sel=-1;
+function qRender(idx){
+  var i=(idx===undefined)?S.ans.filter(function(a){return a}).length:idx;
+  if(i>=20){$("#qbox").innerHTML='<div class="card"><h3>Semua tantangan selesai! 🎉</h3><p>Skor poin: '+pts()+' / 100.</p><div class="row"><button class="btn alt" id="redo">ULANGI LATIHAN</button><button class="btn" data-go="refleksi">Isi Refleksi →</button></div></div>';$("#redo").onclick=redo;return}
+  var q=Q[i],a=S.ans[i];sel=a?a.sel:-1;
+  var st=["Pos 1 · Kebun Teh Puncak","Pos 2 · Pegunungan Bandung","Pos 3 · Desa Sunda","Pos 4 · Wisata Alam Jawa Barat"][i<4?0:i<10?1:i<16?2:3];
+  $("#qbox").innerHTML='<div class="story">'+st+': selesaikan misi ini untuk melanjutkan perjalanan!</div><div class="card"><div style="display:flex;justify-content:space-between;font-weight:600"><span>Soal '+(i+1)+'/20</span><span>⭐ '+pts()+' poin</span></div><div class="prog"><i style="width:'+((i+(a?1:0))/20*100)+'%"></i></div><p style="margin-top:12px"><span class="tag">'+q[0]+'</span><span class="tag">'+q[1]+'</span></p><p style="font-size:1.05rem">'+q[2]+'</p><div id="opts">'+q[3].map(function(o,k){return '<button class="opt" data-k="'+k+'"><b>'+L[k]+'</b><span>'+o+'</span></button>'}).join("")+'</div><div id="fb"></div><div class="row"><span></span><button class="btn" id="conf" disabled>KONFIRMASI JAWABAN</button></div></div>';
+  $("#opts").onclick=function(e){var b=e.target.closest(".opt");if(!b||S.ans[i])return;sel=+b.dataset.k;document.querySelectorAll(".opt").forEach(function(x){x.classList.toggle("sel",x===b)});$("#conf").disabled=false};
+  $("#conf").onclick=function(){if(sel<0||S.ans[i])return;S.ans[i]={sel:sel,ok:sel===q[4]};save();qRender(i)};
+  if(a){
+    document.querySelectorAll(".opt").forEach(function(x,k){x.disabled=true;if(k===q[4])x.classList.add("right");else if(k===a.sel)x.classList.add("wrong")});
+    $("#fb").innerHTML='<div class="fb '+(a.ok?"ok":"no")+'"><b>'+(a.ok?"✅ Benar! +5 poin. Langkahmu mantap, Penjelajah!":"❌ Belum tepat. Jawaban yang benar: "+L[q[4]]+".")+'</b><br><b>Pembahasan:</b> '+q[5]+'</div>';
+    var c=$("#conf");c.disabled=false;c.textContent=i<19?"SOAL BERIKUTNYA →":"SELESAI → REFLEKSI";
+    c.onclick=function(){if(i<19){qRender(i+1);window.scrollTo({top:0,behavior:"smooth"})}else show("refleksi")};
+  }
+}
+function pts(){return S.ans.filter(function(a){return a&&a.ok}).length*5}
+function redo(){S.ans=[];S.ref={};save();show("latihan")}
+
+/* REFLEKSI */
+var RF=[["Apakah kamu sudah memahami materi statistika?","r",["Sudah paham","Cukup paham","Belum paham"]],["Bagian materi apa yang paling mudah kamu pahami?","s",MT],["Bagian materi apa yang masih sulit dipahami?","s",MT.concat(["Tidak ada"])],["Apakah latihan soal membantu meningkatkan pemahamanmu?","r",["Sangat membantu","Cukup membantu","Kurang membantu"]],["Apa yang akan kamu lakukan untuk meningkatkan pemahamanmu tentang statistika?","t"]];
+function rRender(){
+  $("#rbox").innerHTML=RF.map(function(r,i){var v=S.ref["r"+i]||"",h='<div class="q"><p>'+(i+1)+'. '+r[0]+'</p>';
+    if(r[1]==="r")h+=r[2].map(function(o){return '<label><input type="radio" name="r'+i+'" value="'+o+'"'+(v===o?" checked":"")+'>'+o+'</label>'}).join("");
+    else if(r[1]==="s")h+='<select data-r="r'+i+'"><option value="">— pilih —</option>'+r[2].map(function(o){return '<option'+(v===o?" selected":"")+'>'+o+'</option>'}).join("")+'</select>';
+    else h+='<textarea rows="3" data-r="r'+i+'" placeholder="Tulis rencanamu...">'+v+'</textarea>';
+    return h+'</div>'}).join("")+'<div class="story">“Belajar itu seperti mendaki gunung: pelan-pelan asal terus melangkah, puncak pasti terlihat.” 🌱</div>'}
+function rCollect(){document.querySelectorAll("#rbox input:checked").forEach(function(x){S.ref[x.name]=x.value});document.querySelectorAll("#rbox [data-r]").forEach(function(x){S.ref[x.dataset.r]=x.value});save()}
+$("#rsave").onclick=function(){rCollect();show("hasil")};
+
+/* HASIL */
+function hRender(){
+  var n=S.ans.filter(function(a){return a}).length,b=S.ans.filter(function(a){return a&&a.ok}).length,s=n-b,nilai=b/20*100;
+  var k=nilai>=90?0:nilai>=80?1:nilai>=70?2:3;
+  var C=[["Sangat Baik","Siswa telah memahami materi statistika dengan sangat baik.","Luar biasa! Kamu penjelajah sejati. Bagikan ilmumu kepada temanmu."],["Baik","Siswa telah memahami sebagian besar materi dengan baik.","Hebat! Sedikit lagi menuju puncak. Pelajari lagi soal yang masih keliru."],["Cukup","Siswa telah memahami konsep dasar, tetapi masih perlu berlatih.","Kamu sudah di jalur yang benar. Perbanyak latihan, hasilnya pasti naik."],["Perlu Belajar Kembali","Siswa perlu mengulang materi dan mempelajari kembali pembahasan soal.","Jangan menyerah! Setiap penjelajah pernah tersesat. Ulangi materi lalu coba lagi."]][k];
+  var p=S.p||{nama:"-",kelas:"-",absen:"-",sekolah:"-"};
+  $("#hbox").innerHTML='<div class="card"><p><b>'+esc(p.nama)+'</b> · Kelas '+esc(p.kelas)+' · Absen '+esc(p.absen)+'<br>'+esc(p.sekolah)+'</p><div class="score">'+Math.round(nilai*10)/10+'</div><p style="text-align:center;font-size:1.3rem;margin:.2em"><b>'+C[0]+'</b></p><div class="prog"><i style="width:'+nilai+'%"></i></div>'+
+  '<div class="stat"><div><b>'+n+'</b>soal dikerjakan</div><div><b>'+b+'</b>jawaban benar</div><div><b>'+s+'</b>jawaban salah</div><div><b>'+nilai+'%</b>keberhasilan</div></div>'+
+  '<div class="f">Nilai = (Jumlah benar ÷ 20) × 100 = ('+b+' ÷ 20) × 100 = '+nilai+'</div>'+
+  (n<20?'<p class="err">Kamu baru mengerjakan '+n+' dari 20 soal. Selesaikan dulu latihan agar nilainya lengkap.</p>':'')+
+  '<h3>INTERPRETASI HASIL BELAJAR</h3><p>'+C[1]+'</p><div class="story">'+C[2]+'</div></div>'+
+  '<div class="row"><button class="btn alt" id="again">ULANGI LATIHAN</button><button class="btn" data-go="tutup">Kesimpulan →</button><button class="btn alt" data-go="home">KEMBALI KE BERANDA</button></div>';
+  $("#again").onclick=redo;
+}
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+
+/* INIT */
+load();
+if(S.p){["nama","kelas","absen","sekolah"].forEach(function(f){$("#"+f).value=S.p[f]||""})}
+navDraw("home");
+</script>
+</body>
+</html>
